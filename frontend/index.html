@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hire Wings; Pine Policy Bot</title>
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="rail" id="rail">
+      <div class="rail-top">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 6.5A2.5 2.5 0 0 1 7.5 4h9A2.5 2.5 0 0 1 19 6.5v6A2.5 2.5 0 0 1 16.5 15H10l-4 3.5V6.5z"/>
+          </svg>
+        </div>
+        <button class="icon-btn" id="collapse-rail" type="button" aria-label="Hide sidebar">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="4" y="5" width="16" height="14" rx="2"/>
+            <path d="M9 5v14"/>
+          </svg>
+        </button>
+      </div>
+
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="6"/>
+          <path d="M20 20l-3.5-3.5"/>
+        </svg>
+        <input id="search" type="search" placeholder="Search..." />
+      </label>
+
+      <button class="new-chat" id="new-chat" type="button">
+        <span>+</span> New chat
+      </button>
+
+      <p class="side-label">Policies</p>
+      <div class="side-list" id="policy-list">
+        <button class="side-item" type="button" data-question="How many annual leave days?">Leave policy</button>
+        <button class="side-item" type="button" data-question="What is the meal cap?">Expense policy</button>
+        <button class="side-item" type="button" data-question="How many office days each week?">Remote work</button>
+        <button class="side-item" type="button" data-question="What should I do if I see harassment?">Conduct policy</button>
+      </div>
+
+      <p class="side-label">Recent</p>
+      <div class="side-list recents" id="recent-list">
+        <p class="side-empty" id="recent-empty">No questions yet</p>
+      </div>
+
+      <div class="rail-foot">
+        <div class="avatar">HP</div>
+        <div>
+          <p class="foot-name">Hire Wings; Pine</p>
+          <p class="foot-sub">Made-up company policies</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn" id="open-rail" type="button" aria-label="Show sidebar">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="4" y="5" width="16" height="14" rx="2"/>
+            <path d="M9 5v14"/>
+          </svg>
+        </button>
+        <p class="crumb" id="crumb">Policy chat / New question</p>
+      </header>
+
+      <section class="thread" id="thread">
+        <div class="empty" id="empty">
+          <div class="logo logo-lg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 6.5A2.5 2.5 0 0 1 7.5 4h9A2.5 2.5 0 0 1 19 6.5v6A2.5 2.5 0 0 1 16.5 15H10l-4 3.5V6.5z"/>
+            </svg>
+          </div>
+          <h1>Hello</h1>
+          <p>What can I help you with today?</p>
+        </div>
+        <div class="messages hidden" id="messages"></div>
+      </section>
+
+      <div class="composer-wrap">
+        <form class="composer" id="composer">
+          <textarea
+            id="question"
+            maxlength="500"
+            rows="2"
+            placeholder="How can I help you today?"
+          ></textarea>
+          <div class="composer-bar">
+            <p class="composer-hint">Answers come from Hire Wings; Pine policy files only.</p>
+            <button class="send" id="send" type="submit" aria-label="Send">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 19V5"/>
+                <path d="M6 11l6-6 6 6"/>
+              </svg>
+            </button>
+          </div>
+        </form>
+        <p class="disclaimer">The bot can make mistakes. Check the source file before you rely on an answer.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/chat.js"></script>
+</body>
+</html>
