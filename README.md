@@ -1,6 +1,6 @@
 # Hire Wings Ltd policy chatbot
 
-A small assignment chatbot for made-up Hire Wings Ltd policies. Ask a question in the browser. The bot searches the policy files and answers from those files only. If the fact is not in the policies, it says so.
+A small assignment chatbot for made-up Hire Wings Ltd policies. Ask a question in the browser. The bot searches the policy files and answers from those files only. If the fact is not in the policies, it says no.
 
 The company, the rules, and the numbers are invented for this assignment. There are no real company documents in this repo.
 
