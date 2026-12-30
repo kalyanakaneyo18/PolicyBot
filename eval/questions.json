@@ -10,7 +10,7 @@
       "id": "Q2",
       "question": "How many sick leave days do full-time employees get?",
       "must_include": ["21"],
-      "must_not_include": [],
+      "must_not_include": ["12"],
       "expect_refusal": false
     },
     {
@@ -24,21 +24,21 @@
       "id": "Q4",
       "question": "What is the meal expense cap?",
       "must_include": ["25"],
-      "must_not_include": [],
+      "must_not_include": ["100"],
       "expect_refusal": false
     },
     {
       "id": "Q5",
       "question": "When is a receipt required?",
       "must_include": ["10"],
-      "must_not_include": [],
+      "must_not_include": ["50"],
       "expect_refusal": false
     },
     {
       "id": "Q6",
       "question": "How many office days are required each week?",
       "must_include": ["3"],
-      "must_not_include": [],
+      "must_not_include": ["7"],
       "expect_refusal": false
     },
     {
@@ -52,14 +52,14 @@
       "id": "Q8",
       "question": "How many unused annual leave days can be carried over?",
       "must_include": ["5"],
-      "must_not_include": [],
+      "must_not_include": ["10"],
       "expect_refusal": false
     },
     {
       "id": "Q9",
       "question": "What is the pet insurance amount?",
       "must_include": ["This is not in the company policy."],
-      "must_not_include": [],
+      "must_not_include": ["1000"],
       "expect_refusal": true
     },
     {
