@@ -45,7 +45,7 @@
       "id": "Q7",
       "question": "What are the core hours?",
       "must_include": ["10:00", "16:00"],
-      "must_not_include": [],
+      "must_not_include": ["9:00", "17:00"],
       "expect_refusal": false
     },
     {
