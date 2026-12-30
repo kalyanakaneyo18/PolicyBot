@@ -85,6 +85,16 @@ Try:
 .\.venv\Scripts\ruff.exe check .
 ```
 
+## 10-question eval
+
+Start the app first, then run:
+
+```powershell
+.\.venv\Scripts\python.exe eval\run_eval.py
+```
+
+The script asks `/chat` the 10 questions in `eval/questions.json`, prints PASS or FAIL for each one, then prints `score: X/10` and any failed ids. The latest saved run is in `eval/results.txt`.
+
 ## Project layout
 
 ```
@@ -92,6 +102,7 @@ policies/          made-up Hire Wings Ltd policy files
 backend/app/       FastAPI app, ingest, retrieve, guards, Groq call
 frontend/          chat page
 tests/             pytest checks
+eval/              10-question test, checker, and saved score
 .env.example       placeholder for GROQ_API_KEY and GROQ_MODEL
 WRITEUP.md         half-page note on one mistake
 ```
@@ -102,4 +113,3 @@ WRITEUP.md         half-page note on one mistake
 - Chat history stays in the browser. A refresh starts a new chat.
 - Answers depend on retrieval. If the wrong chunk is ranked high, the model can mix nearby facts.
 - A Groq key is required. Without it the app will not start.
-- The 10-question eval script is not in this repo yet.
