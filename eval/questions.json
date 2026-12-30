@@ -15,7 +15,7 @@
     },
     {
       "id": "Q3",
-      "question": "How many vacation days do employees get?",
+      "question": "How many study leave days?",
       "must_include": ["12"],
       "must_not_include": ["21"],
       "expect_refusal": false
